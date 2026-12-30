@@ -43,7 +43,8 @@ python -m http.server 8843 --bind 127.0.0.1
 - `resume.html`: 기존 웹 이력서 형식, 코드 확인에 따른 문구 정정
 - `assets/icons/`: 구조도·스택에 사용하는 기술 SVG 아이콘
 - `FONT-LICENSE.txt`: 기존 Noto Sans KR 서체 라이선스
-- `resume.pdf`, `portfolio.pdf`: 앞서 제작한 공개용 다운로드 문서. 웹의 8개 상세 전체를 출력한 파일은 아닙니다.
+- `resume.pdf`: 2026-12-30 최신 이력서(1쪽)의 공개용 사본 — 원본에서 전화번호 표기와 `tel:` 링크를 제거(redaction)해 텍스트 추출에도 전화번호가 남지 않습니다.
+- `portfolio.pdf`: 2026-12-30 최신 포트폴리오(13쪽) 원본. 웹의 8개 상세 전체를 출력한 파일은 아닙니다.
 
 메인에 포함된 서체·일러스트와 로컬 SVG를 사용합니다. 기술 아이콘 출처는 [Devicon](https://github.com/devicons/devicon)입니다. 각 기술 명칭과 로고는 해당 소유자의 자산이며 후원·제휴를 뜻하지 않습니다.
 
@@ -58,7 +59,7 @@ python -m http.server 8843 --bind 127.0.0.1
 
 ## 배포와 개인정보
 
-명시적인 게시 요청 후 `main`에 반영하면 기존 GitHub Actions가 GitHub Pages로 배포합니다. GitHub 프로필 저장소와 각 Coders.kr 서비스는 수정 대상이 아닙니다. 비공개 지원용 원본, 작업 기록, 백업은 배포 자산에 포함하지 않습니다. 공개용 이력서 PDF는 원본에서 전화번호를 제거한 뒤 재출력한 문서입니다.
+명시적인 게시 요청 후 `main`에 반영하면 기존 GitHub Actions가 GitHub Pages로 배포합니다. GitHub 프로필 저장소와 각 Coders.kr 서비스는 수정 대상이 아닙니다. 비공개 지원용 원본, 작업 기록, 백업은 배포 자산에 포함하지 않습니다. 공개용 이력서 PDF(`resume.pdf`)는 2026-12-30 최신 이력서 원본에서 전화번호 표기와 `tel:` 링크를 제거한 공개용 사본입니다(원본 PDF와 첨부는 비공개이며 이 저장소에 포함하지 않습니다).
 
 ## UI 검증
 
