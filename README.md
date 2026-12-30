@@ -76,6 +76,8 @@ python -m http.server 8843 --bind 127.0.0.1
 ## UI 검증
 
 - 2026-12-30 갱신 후 라이브 GitHub Pages에서 데스크톱(1920×945) 및 390×844 폭으로 메인·대표 프로젝트 상세·resume.html 렌더링 확인 (스크린샷: `work/heeseung-backend-portfolio-screens/`)
+- 추가 프로젝트 5개 상세 갱신 후 라이브에서 검은 자정(카드 클릭)·살도북·안심생활·세글자쿵·해수담수화 다이얼로그를 열어 렌더링 확인 (스크린샷: `work/heeseung-backend-portfolio-screens/extra-mafia-top.png`, `extra-mafia-case3.png`, `extra-saldo-top.png`, `extra-ansim-top.png`, `extra-kkoong-top.png`, `extra-desalination-top.png`)
+- 검은 자정 카드의 PostgreSQL 배지, 목차 3개(01~03) 이동, 구조도·표 표시와 데스크톱 가로 넘침 없음(`modal-scroll scrollWidth 1165 = clientWidth 1165`) 확인
 - 4개 역량 카드(1→4열→2열→1열), 상단 PDF 버튼·contact 링크, StockPilot·날씨한편·아침결 4사례 목차 이동 확인
 - 프로젝트별 열기·닫기, 목차 이동, 직접 링크(`#project-stockpilot` 등), 뒤로가기·앞으로가기
 - 키보드 Tab·Shift+Tab·Enter·Space·Escape와 포커스 복귀
